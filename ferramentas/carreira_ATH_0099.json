@@ -1,0 +1,96 @@
+{
+  "asset_type": "career_progression_portrait_pack",
+  "identity_lock": {
+    "player_id": "ATH_0099",
+    "role": "goalkeeper",
+    "nationality": "Brazilian",
+    "anchor_image_required": true,
+    "fixed_facial_traits": [
+      "same bone structure and strong jawline across all seasons",
+      "identical interpupillary distance and deep-set dark brown eyes",
+      "same straight nose bridge and slightly full lower lip",
+      "consistent medium-tan skin tone base",
+      "same ear shape and natural slight facial asymmetry"
+    ],
+    "camera_preset": {
+      "framing": "front-facing head and shoulders bust portrait",
+      "lens": "85mm documentary portrait lens",
+      "lighting": "soft natural stadium-tunnel or locker-room light, realistic skin pores, no studio airbrushing",
+      "aspect_ratio": "3:4"
+    },
+    "global_negative_constraints": [
+      "plastic skin",
+      "over-smoothed face",
+      "changing ethnicity or eye color",
+      "different nose or jaw shape",
+      "extra fingers or deformed neck",
+      "watermarks",
+      "embedded text inside the portrait",
+      "duplicated numbers",
+      "real-world copyrighted club crests or sponsors"
+    ],
+    "jersey_design": "plain green V-neck goalkeeper jersey with yellow collar, yellow shoulder panels and one vertical yellow side stripe, no crest, no logos, no numbers"
+  },
+  "seasons": [
+    {
+      "season": "T1",
+      "label": "Temporada 1 (19 anos - Estreia)",
+      "age": 19,
+      "state": "rookie_confident",
+      "expression": "subtle natural smile, bright alert eyes, hopeful energy",
+      "hair": "short tight fade, thick dark curly hair, clean hairline",
+      "beard": "clean shaven with very faint teenage peach fuzz",
+      "skin_and_aging": "smooth youthful skin, zero forehead lines, even complexion",
+      "fatigue_level": 0.1,
+      "fatigue_visuals": "no dark circles, hydrated eyes, calm posture",
+      "jersey_wear": "clean fictional goalkeeper jersey, crisp fabric, dry collar",
+      "prompt_en": "Documentary 85mm bust portrait of the exact same 19-year-old Brazilian male goalkeeper from the anchor image, front-facing, identical jawline, nose, and dark brown eyes. Subtle confident smile, fresh youthful skin with natural pores, short tight fade hair, clean shaven, wearing a clean fictional goalkeeper jersey, soft natural press-area lighting, no text, no watermark, photorealistic raw photography. Jersey design is identical in every season: plain green V-neck goalkeeper jersey with yellow collar, yellow shoulder panels and one vertical yellow side stripe, no crest, no logos, no numbers. Wear level: clean fictional goalkeeper jersey, crisp fabric, dry collar."
+    },
+    {
+      "season": "T3",
+      "label": "Temporada 3 (22 anos - Fadiga)",
+      "age": 22,
+      "state": "exhausted_under_pressure",
+      "expression": "neutral-tense mouth slightly parted, heavy gaze directly at camera",
+      "hair": "slightly overgrown damp hair with loose sweaty strands on forehead",
+      "beard": "patchy 4-day stubble, uneven jaw shadow",
+      "skin_and_aging": "early fine expression lines around eyes, raw texture, subtle redness on cheeks",
+      "fatigue_level": 0.85,
+      "fatigue_visuals": "pronounced dark under-eye circles, slightly bloodshot eyes, light sweat sheen on forehead and neck",
+      "jersey_wear": "damp sweat-soaked fictional goalkeeper jersey with grass and mud smudges on collar and shoulders",
+      "prompt_en": "Documentary 85mm bust portrait of the exact same Brazilian male goalkeeper from the anchor image now aged 22, strictly preserving identical bone structure, nose, eyes, and skin tone. Exhausted expression, pronounced dark circles under slightly bloodshot eyes, damp messy hair, patchy 4-day stubble, sweat and light dirt smudges on cheeks and neck, wearing a sweat-soaked mud-stained fictional goalkeeper jersey, dim locker-room fluorescent light, raw photorealistic, no text, no watermark. Jersey design is identical in every season: plain green V-neck goalkeeper jersey with yellow collar, yellow shoulder panels and one vertical yellow side stripe, no crest, no logos, no numbers. Wear level: damp sweat-soaked fictional goalkeeper jersey with grass and mud smudges on collar and shoulders."
+    },
+    {
+      "season": "T6",
+      "label": "Temporada 6 (25 anos - Auge)",
+      "age": 25,
+      "state": "peak_prime_leader",
+      "expression": "composed intense stare, closed mouth, authoritative calm",
+      "hair": "sharply groomed short tapered cut, dense dark hair",
+      "beard": "well-trimmed full short beard, clean cheek and neck lines",
+      "skin_and_aging": "mature athletic skin, light crow's feet, slight sun-weathered tone from outdoor training",
+      "fatigue_level": 0.25,
+      "fatigue_visuals": "focused rested eyes, minimal under-eye shadow, subtle forehead tension",
+      "jersey_wear": "clean fitted fictional goalkeeper jersey with minor crease folds, crisp texture",
+      "prompt_en": "Documentary 85mm bust portrait of the exact same Brazilian male goalkeeper from the anchor image now aged 25 at physical peak, strictly preserving identical facial structure, nose, and dark brown eyes. Calm authoritative expression, sharply groomed short hair, neat trimmed short beard, mature skin with natural pores and light sun weathering, wearing a crisp fictional goalkeeper jersey, dramatic soft stadium-tunnel lighting, photorealistic editorial photography, no text, no watermark. Jersey design is identical in every season: plain green V-neck goalkeeper jersey with yellow collar, yellow shoulder panels and one vertical yellow side stripe, no crest, no logos, no numbers. Wear level: clean fitted fictional goalkeeper jersey with minor crease folds, crisp texture."
+    },
+    {
+      "season": "T10",
+      "label": "Temporada 10 (29 anos - Veterano)",
+      "age": 29,
+      "state": "seasoned_veteran",
+      "expression": "stoic determined gaze, slight furrow between eyebrows, resilient presence",
+      "hair": "short classic cut with subtle temple recession and a few scattered silver strands",
+      "beard": "fuller rugged beard with light salt-and-pepper flecks along the chin",
+      "skin_and_aging": "visible forehead creases, deeper nasolabial lines, mature weathered skin texture",
+      "fatigue_level": 0.45,
+      "fatigue_visuals": "experienced heavy eyelids, faint under-eye lines, slight glistening sweat after match",
+      "jersey_wear": "worn-in fictional goalkeeper jersey with light turf marks and subtle fabric pilling",
+      "prompt_en": "Documentary 85mm bust portrait of the exact same Brazilian male goalkeeper from the anchor image now aged 29, strictly preserving identical facial structure, nose, jawline, and eye spacing. Stoic veteran expression, deeper forehead and smile lines, subtle receding temples with a few gray hairs, rugged full beard with sparse salt-and-pepper flecks, slightly weathered skin with natural pores, wearing a slightly worn fictional goalkeeper jersey with light turf stains, natural overcast stadium light, raw photorealistic, no text, no watermark. Jersey design is identical in every season: plain green V-neck goalkeeper jersey with yellow collar, yellow shoulder panels and one vertical yellow side stripe, no crest, no logos, no numbers. Wear level: worn-in fictional goalkeeper jersey with light turf marks and subtle fabric pilling."
+    }
+  ],
+  "assembly_instructions": {
+    "method": "generate_individually_then_composite",
+    "reason": "Generating 4 faces in one single image breaks facial identity and introduces text typos. Render each season as a separate 3:4 image using T1 as the image reference, then composite into a 4-column grid via Python (Pillow) or Canvas with clean typography."
+  }
+}
